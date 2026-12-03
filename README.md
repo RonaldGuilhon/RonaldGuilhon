@@ -71,14 +71,14 @@ Desenvolvedor **FullStack** com **2 anos de experiência**, formado em **Anális
 
 </div>
 
-## 🐍 Contribuições
+## 🌆 Contribuições em 3D
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RonaldGuilhon/RonaldGuilhon/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RonaldGuilhon/RonaldGuilhon/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="Cobrinha comendo as contribuições do GitHub" src="https://raw.githubusercontent.com/RonaldGuilhon/RonaldGuilhon/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RonaldGuilhon/RonaldGuilhon/main/profile-3d-contrib/profile-night-view.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RonaldGuilhon/RonaldGuilhon/main/profile-3d-contrib/profile-green.svg" />
+  <img width="100%" alt="Gráfico 3D das contribuições no GitHub" src="https://raw.githubusercontent.com/RonaldGuilhon/RonaldGuilhon/main/profile-3d-contrib/profile-night-view.svg" />
 </picture>
 
 </div>

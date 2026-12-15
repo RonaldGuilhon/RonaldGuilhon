@@ -25,9 +25,9 @@
 
 ## 👋 Sobre mim
 
-Desenvolvedor **FullStack** com **2 anos de experiência**, formado em **Análise e Desenvolvimento de Sistemas** e pós-graduado em **Desenvolvimento de Sistemas com Java**.
+Desenvolvedor **Java** com **2 anos de experiência**, formado em **Análise e Desenvolvimento de Sistemas** e pós-graduado em **Desenvolvimento de Sistemas com Java**.
 
-- 💼 Desenvolvimento **FullStack** com foco em **backend**
+- 💼 Desenvolvimento **backend** com foco em **Java**
 - 🧱 **APIs REST**, automação e arquitetura limpa
 - 🗄️ Bancos de dados **MySQL** e **PostgreSQL**
 - 📚 Sempre estudando boas práticas e novas tecnologias
@@ -38,11 +38,7 @@ Desenvolvedor **FullStack** com **2 anos de experiência**, formado em **Anális
 
 **Backend**
 
-<img alt="Java, PHP, Python, Node.js e NestJS" src="https://skillicons.dev/icons?i=java,php,python,nodejs,nestjs&theme=dark&perline=5" />
-
-**Frontend**
-
-<img alt="HTML, CSS, JavaScript, TypeScript e Angular" src="https://skillicons.dev/icons?i=html,css,javascript,typescript,angular&theme=dark&perline=5" />
+<img alt="Java" src="https://skillicons.dev/icons?i=java&theme=dark&perline=5" />
 
 **Dados & Ferramentas**
 

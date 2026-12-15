@@ -8,7 +8,7 @@
 <a href="https://github.com/RonaldGuilhon?tab=repositories&sort=stargazers">
   <img alt="Estrelas" title="Total de estrelas" src="https://img.shields.io/github/stars/RonaldGuilhon?style=for-the-badge&color=F59E0B&labelColor=0B1220&logo=star&label=Estrelas&logoColor=white" />
 </a>
-<img alt="Repositórios públicos" title="Repositórios públicos" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FRonaldGuilhon&query=public_repos&label=Reposit%C3%B3rios&style=for-the-badge&color=22C55E&labelColor=0B1220&logo=github&logoColor=white" />
+<img alt="Repositórios públicos" title="Repositórios públicos" src="https://img.shields.io/badge/Reposit%C3%B3rios-31-22C55E?style=for-the-badge&labelColor=0B1220&logo=github&logoColor=white" />
 
 <!--
   🔗 Para adicionar LinkedIn e e-mail, descomente e troque os valores:
